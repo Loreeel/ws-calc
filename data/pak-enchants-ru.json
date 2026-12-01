@@ -1,0 +1,1875 @@
+{
+  "crystals": [
+    {
+      "itemId": 2661,
+      "name": "кристалл нож",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 2662,
+      "name": "кристалл 1меч",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 2663,
+      "name": "кристалл лук",
+      "iconId": 598,
+      "iconPath": "icons/db_icons/large/598.imgp",
+      "iconUrl": "assets/pak-icons/db/598.png"
+    },
+    {
+      "itemId": 3937,
+      "name": "кристалл 2 меч",
+      "iconId": 598,
+      "iconPath": "icons/db_icons/large/598.imgp",
+      "iconUrl": "assets/pak-icons/db/598.png"
+    },
+    {
+      "itemId": 3938,
+      "name": "кристалл 1топор",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 3939,
+      "name": "кристалл 2топор",
+      "iconId": 598,
+      "iconPath": "icons/db_icons/large/598.imgp",
+      "iconUrl": "assets/pak-icons/db/598.png"
+    },
+    {
+      "itemId": 3940,
+      "name": "кристалл 1булава",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 3941,
+      "name": "кристалл 2булава",
+      "iconId": 598,
+      "iconPath": "icons/db_icons/large/598.imgp",
+      "iconUrl": "assets/pak-icons/db/598.png"
+    },
+    {
+      "itemId": 3942,
+      "name": "кристалл копьё",
+      "iconId": 598,
+      "iconPath": "icons/db_icons/large/598.imgp",
+      "iconUrl": "assets/pak-icons/db/598.png"
+    },
+    {
+      "itemId": 3943,
+      "name": "кристалл посох",
+      "iconId": 595,
+      "iconPath": "icons/db_icons/large/595.imgp",
+      "iconUrl": "assets/pak-icons/db/595.png"
+    },
+    {
+      "itemId": 3944,
+      "name": "кристалл арбалет",
+      "iconId": 598,
+      "iconPath": "icons/db_icons/large/598.imgp",
+      "iconUrl": "assets/pak-icons/db/598.png"
+    },
+    {
+      "itemId": 3945,
+      "name": "кристалл мудрости",
+      "iconId": 607,
+      "iconPath": "icons/db_icons/large/607.imgp",
+      "iconUrl": "assets/pak-icons/db/607.png"
+    },
+    {
+      "itemId": 3946,
+      "name": "кристалл регенерации энергии",
+      "iconId": 600,
+      "iconPath": "icons/db_icons/large/600.imgp",
+      "iconUrl": "assets/pak-icons/db/600.png"
+    },
+    {
+      "itemId": 3947,
+      "name": "кристалл пробивной способности",
+      "iconId": 606,
+      "iconPath": "icons/db_icons/large/606.imgp",
+      "iconUrl": "assets/pak-icons/db/606.png"
+    },
+    {
+      "itemId": 3948,
+      "name": "кристалл точности",
+      "iconId": 608,
+      "iconPath": "icons/db_icons/large/608.imgp",
+      "iconUrl": "assets/pak-icons/db/608.png"
+    },
+    {
+      "itemId": 3949,
+      "name": "кристалл удара",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 3950,
+      "name": "Кристалл скорости",
+      "iconId": 602,
+      "iconPath": "icons/db_icons/large/602.imgp",
+      "iconUrl": "assets/pak-icons/db/602.png"
+    },
+    {
+      "itemId": 4269,
+      "name": "Малый кристалл коварства",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 4270,
+      "name": "Малый кристалл ярости",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 4271,
+      "name": "Малый кристалл гнева",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 4272,
+      "name": "Малый кристалл воодушевления",
+      "iconId": 589,
+      "iconPath": "icons/db_icons/large/589.imgp",
+      "iconUrl": "assets/pak-icons/db/589.png"
+    },
+    {
+      "itemId": 4273,
+      "name": "Малый кристалл магии",
+      "iconId": 592,
+      "iconPath": "icons/db_icons/large/592.imgp",
+      "iconUrl": "assets/pak-icons/db/592.png"
+    },
+    {
+      "itemId": 4274,
+      "name": "Малый кристалл магии",
+      "iconId": 592,
+      "iconPath": "icons/db_icons/large/592.imgp",
+      "iconUrl": "assets/pak-icons/db/592.png"
+    },
+    {
+      "itemId": 4275,
+      "name": "Малый кристалл мудрости",
+      "iconId": 593,
+      "iconPath": "icons/db_icons/large/593.imgp",
+      "iconUrl": "assets/pak-icons/db/593.png"
+    },
+    {
+      "itemId": 4276,
+      "name": "Малый кристалл гармонии",
+      "iconId": 593,
+      "iconPath": "icons/db_icons/large/593.imgp",
+      "iconUrl": "assets/pak-icons/db/593.png"
+    },
+    {
+      "itemId": 4277,
+      "name": "Малый кристалл точности",
+      "iconId": 591,
+      "iconPath": "icons/db_icons/large/591.imgp",
+      "iconUrl": "assets/pak-icons/db/591.png"
+    },
+    {
+      "itemId": 4278,
+      "name": "Малый кристалл смертоносности",
+      "iconId": 589,
+      "iconPath": "icons/db_icons/large/589.imgp",
+      "iconUrl": "assets/pak-icons/db/589.png"
+    },
+    {
+      "itemId": 4279,
+      "name": "Крупный кристалл коварства",
+      "iconId": 598,
+      "iconPath": "icons/db_icons/large/598.imgp",
+      "iconUrl": "assets/pak-icons/db/598.png"
+    },
+    {
+      "itemId": 4280,
+      "name": "Крупный кристалл ярости",
+      "iconId": 598,
+      "iconPath": "icons/db_icons/large/598.imgp",
+      "iconUrl": "assets/pak-icons/db/598.png"
+    },
+    {
+      "itemId": 4281,
+      "name": "Крупный кристалл воли",
+      "iconId": 596,
+      "iconPath": "icons/db_icons/large/596.imgp",
+      "iconUrl": "assets/pak-icons/db/596.png"
+    },
+    {
+      "itemId": 4282,
+      "name": "Крупный кристалл храбрости",
+      "iconId": 596,
+      "iconPath": "icons/db_icons/large/596.imgp",
+      "iconUrl": "assets/pak-icons/db/596.png"
+    },
+    {
+      "itemId": 4468,
+      "name": "Крупный кристалл гнева",
+      "iconId": 598,
+      "iconPath": "icons/db_icons/large/598.imgp",
+      "iconUrl": "assets/pak-icons/db/598.png"
+    },
+    {
+      "itemId": 4469,
+      "name": "Крупный кристалл воодушевления",
+      "iconId": 596,
+      "iconPath": "icons/db_icons/large/596.imgp",
+      "iconUrl": "assets/pak-icons/db/596.png"
+    },
+    {
+      "itemId": 4470,
+      "name": "Крупный кристалл магии",
+      "iconId": 595,
+      "iconPath": "icons/db_icons/large/595.imgp",
+      "iconUrl": "assets/pak-icons/db/595.png"
+    },
+    {
+      "itemId": 4471,
+      "name": "Крупный кристалл магии",
+      "iconId": 595,
+      "iconPath": "icons/db_icons/large/595.imgp",
+      "iconUrl": "assets/pak-icons/db/595.png"
+    },
+    {
+      "itemId": 4472,
+      "name": "Крупный кристалл мудрости",
+      "iconId": 597,
+      "iconPath": "icons/db_icons/large/597.imgp",
+      "iconUrl": "assets/pak-icons/db/597.png"
+    },
+    {
+      "itemId": 4473,
+      "name": "Крупный кристалл гармонии",
+      "iconId": 597,
+      "iconPath": "icons/db_icons/large/597.imgp",
+      "iconUrl": "assets/pak-icons/db/597.png"
+    },
+    {
+      "itemId": 4474,
+      "name": "Крупный кристалл точности",
+      "iconId": 594,
+      "iconPath": "icons/db_icons/large/594.imgp",
+      "iconUrl": "assets/pak-icons/db/594.png"
+    },
+    {
+      "itemId": 4475,
+      "name": "Крупный кристалл смертоносности",
+      "iconId": 596,
+      "iconPath": "icons/db_icons/large/596.imgp",
+      "iconUrl": "assets/pak-icons/db/596.png"
+    },
+    {
+      "itemId": 4477,
+      "name": "Малый кристалл воли",
+      "iconId": 589,
+      "iconPath": "icons/db_icons/large/589.imgp",
+      "iconUrl": "assets/pak-icons/db/589.png"
+    },
+    {
+      "itemId": 4478,
+      "name": "Малый кристалл храбрости",
+      "iconId": 589,
+      "iconPath": "icons/db_icons/large/589.imgp",
+      "iconUrl": "assets/pak-icons/db/589.png"
+    },
+    {
+      "itemId": 4493,
+      "name": "Тусклый кристалл коварства",
+      "iconId": 1963,
+      "iconPath": "icons/db_icons/large/1963.imgp",
+      "iconUrl": "assets/pak-icons/db/1963.png"
+    },
+    {
+      "itemId": 4494,
+      "name": "Тусклый кристалл ярости",
+      "iconId": 1960,
+      "iconPath": "icons/db_icons/large/1960.imgp",
+      "iconUrl": "assets/pak-icons/db/1960.png"
+    },
+    {
+      "itemId": 4495,
+      "name": "Тусклый кристалл гнева",
+      "iconId": 1957,
+      "iconPath": "icons/db_icons/large/1957.imgp",
+      "iconUrl": "assets/pak-icons/db/1957.png"
+    },
+    {
+      "itemId": 4496,
+      "name": "Тусклый кристалл воодушевления",
+      "iconId": 1966,
+      "iconPath": "icons/db_icons/large/1966.imgp",
+      "iconUrl": "assets/pak-icons/db/1966.png"
+    },
+    {
+      "itemId": 4497,
+      "name": "Тусклый кристалл воли",
+      "iconId": 1969,
+      "iconPath": "icons/db_icons/large/1969.imgp",
+      "iconUrl": "assets/pak-icons/db/1969.png"
+    },
+    {
+      "itemId": 4498,
+      "name": "Тусклый кристалл храбрости",
+      "iconId": 1954,
+      "iconPath": "icons/db_icons/large/1954.imgp",
+      "iconUrl": "assets/pak-icons/db/1954.png"
+    },
+    {
+      "itemId": 4499,
+      "name": "Тусклый кристалл магии",
+      "iconId": 1972,
+      "iconPath": "icons/db_icons/large/1972.imgp",
+      "iconUrl": "assets/pak-icons/db/1972.png"
+    },
+    {
+      "itemId": 4500,
+      "name": "Тусклый кристалл магии",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 4501,
+      "name": "Тусклый кристалл мудрости",
+      "iconId": 1972,
+      "iconPath": "icons/db_icons/large/1972.imgp",
+      "iconUrl": "assets/pak-icons/db/1972.png"
+    },
+    {
+      "itemId": 4502,
+      "name": "Тусклый кристалл точности",
+      "iconId": 1960,
+      "iconPath": "icons/db_icons/large/1960.imgp",
+      "iconUrl": "assets/pak-icons/db/1960.png"
+    },
+    {
+      "itemId": 4503,
+      "name": "Тусклый кристалл смертоносности",
+      "iconId": 1966,
+      "iconPath": "icons/db_icons/large/1966.imgp",
+      "iconUrl": "assets/pak-icons/db/1966.png"
+    },
+    {
+      "itemId": 4504,
+      "name": "Тусклый кристалл гармонии",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 4505,
+      "name": "Тусклый кристалл проворства",
+      "iconId": 1963,
+      "iconPath": "icons/db_icons/large/1963.imgp",
+      "iconUrl": "assets/pak-icons/db/1963.png"
+    },
+    {
+      "itemId": 4506,
+      "name": "Тусклый кристалл проницания",
+      "iconId": 1957,
+      "iconPath": "icons/db_icons/large/1957.imgp",
+      "iconUrl": "assets/pak-icons/db/1957.png"
+    },
+    {
+      "itemId": 4543,
+      "name": "Малый кристалл проворства",
+      "iconId": 591,
+      "iconPath": "icons/db_icons/large/591.imgp",
+      "iconUrl": "assets/pak-icons/db/591.png"
+    },
+    {
+      "itemId": 4544,
+      "name": "Крупный кристалл проворства",
+      "iconId": 594,
+      "iconPath": "icons/db_icons/large/594.imgp",
+      "iconUrl": "assets/pak-icons/db/594.png"
+    },
+    {
+      "itemId": 4917,
+      "name": "Сумрачный кристалл коварства",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 5165,
+      "name": "Сумрачный кристалл ярости",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 5166,
+      "name": "Сумрачный кристалл гнева",
+      "iconId": 590,
+      "iconPath": "icons/db_icons/large/590.imgp",
+      "iconUrl": "assets/pak-icons/db/590.png"
+    },
+    {
+      "itemId": 5167,
+      "name": "Сумрачный кристалл воодушевления",
+      "iconId": 589,
+      "iconPath": "icons/db_icons/large/589.imgp",
+      "iconUrl": "assets/pak-icons/db/589.png"
+    },
+    {
+      "itemId": 5168,
+      "name": "Сумрачный кристалл магии",
+      "iconId": 592,
+      "iconPath": "icons/db_icons/large/592.imgp",
+      "iconUrl": "assets/pak-icons/db/592.png"
+    },
+    {
+      "itemId": 5169,
+      "name": "Сумрачный кристалл магии",
+      "iconId": 592,
+      "iconPath": "icons/db_icons/large/592.imgp",
+      "iconUrl": "assets/pak-icons/db/592.png"
+    },
+    {
+      "itemId": 5170,
+      "name": "Сумрачный кристалл мудрости",
+      "iconId": 593,
+      "iconPath": "icons/db_icons/large/593.imgp",
+      "iconUrl": "assets/pak-icons/db/593.png"
+    },
+    {
+      "itemId": 5171,
+      "name": "Сумрачный кристалл гармонии",
+      "iconId": 593,
+      "iconPath": "icons/db_icons/large/593.imgp",
+      "iconUrl": "assets/pak-icons/db/593.png"
+    },
+    {
+      "itemId": 5172,
+      "name": "Сумрачный кристалл точности",
+      "iconId": 591,
+      "iconPath": "icons/db_icons/large/591.imgp",
+      "iconUrl": "assets/pak-icons/db/591.png"
+    },
+    {
+      "itemId": 5173,
+      "name": "Сумрачный кристалл смертоносности",
+      "iconId": 589,
+      "iconPath": "icons/db_icons/large/589.imgp",
+      "iconUrl": "assets/pak-icons/db/589.png"
+    },
+    {
+      "itemId": 5174,
+      "name": "Сумрачный кристалл воли",
+      "iconId": 589,
+      "iconPath": "icons/db_icons/large/589.imgp",
+      "iconUrl": "assets/pak-icons/db/589.png"
+    },
+    {
+      "itemId": 5175,
+      "name": "Сумрачный кристалл храбрости",
+      "iconId": 589,
+      "iconPath": "icons/db_icons/large/589.imgp",
+      "iconUrl": "assets/pak-icons/db/589.png"
+    },
+    {
+      "itemId": 5176,
+      "name": "Сумрачный кристалл проворства",
+      "iconId": 591,
+      "iconPath": "icons/db_icons/large/591.imgp",
+      "iconUrl": "assets/pak-icons/db/591.png"
+    },
+    {
+      "itemId": 5177,
+      "name": "Сумрачный кристалл проницания",
+      "iconId": 592,
+      "iconPath": "icons/db_icons/large/592.imgp",
+      "iconUrl": "assets/pak-icons/db/592.png"
+    },
+    {
+      "itemId": 5183,
+      "name": "Кристалл коварства",
+      "iconId": 2035,
+      "iconPath": "icons/db_icons/large/2035.imgp",
+      "iconUrl": "assets/pak-icons/db/2035.png"
+    },
+    {
+      "itemId": 5186,
+      "name": "Кристалл ярости",
+      "iconId": 604,
+      "iconPath": "icons/db_icons/large/604.imgp",
+      "iconUrl": "assets/pak-icons/db/604.png"
+    },
+    {
+      "itemId": 5189,
+      "name": "Кристалл воли",
+      "iconId": 2047,
+      "iconPath": "icons/db_icons/large/2047.imgp",
+      "iconUrl": "assets/pak-icons/db/2047.png"
+    },
+    {
+      "itemId": 5191,
+      "name": "Кристалл храбрости",
+      "iconId": 2047,
+      "iconPath": "icons/db_icons/large/2047.imgp",
+      "iconUrl": "assets/pak-icons/db/2047.png"
+    },
+    {
+      "itemId": 5192,
+      "name": "Кристалл гнева",
+      "iconId": 2026,
+      "iconPath": "icons/db_icons/large/2026.imgp",
+      "iconUrl": "assets/pak-icons/db/2026.png"
+    },
+    {
+      "itemId": 5193,
+      "name": "Кристалл воодушевления",
+      "iconId": 2029,
+      "iconPath": "icons/db_icons/large/2029.imgp",
+      "iconUrl": "assets/pak-icons/db/2029.png"
+    },
+    {
+      "itemId": 5194,
+      "name": "Кристалл магической силы",
+      "iconId": 2038,
+      "iconPath": "icons/db_icons/large/2038.imgp",
+      "iconUrl": "assets/pak-icons/db/2038.png"
+    },
+    {
+      "itemId": 5195,
+      "name": "Кристалл магической силы",
+      "iconId": 2044,
+      "iconPath": "icons/db_icons/large/2044.imgp",
+      "iconUrl": "assets/pak-icons/db/2044.png"
+    },
+    {
+      "itemId": 5197,
+      "name": "Кристалл мудрости",
+      "iconId": 2041,
+      "iconPath": "icons/db_icons/large/2041.imgp",
+      "iconUrl": "assets/pak-icons/db/2041.png"
+    },
+    {
+      "itemId": 5199,
+      "name": "Кристалл гармонии",
+      "iconId": 2041,
+      "iconPath": "icons/db_icons/large/2041.imgp",
+      "iconUrl": "assets/pak-icons/db/2041.png"
+    },
+    {
+      "itemId": 5200,
+      "name": "Кристалл точности",
+      "iconId": 2032,
+      "iconPath": "icons/db_icons/large/2032.imgp",
+      "iconUrl": "assets/pak-icons/db/2032.png"
+    },
+    {
+      "itemId": 5202,
+      "name": "Кристалл смертоносности",
+      "iconId": 2029,
+      "iconPath": "icons/db_icons/large/2029.imgp",
+      "iconUrl": "assets/pak-icons/db/2029.png"
+    },
+    {
+      "itemId": 5204,
+      "name": "Кристалл проворства",
+      "iconId": 2032,
+      "iconPath": "icons/db_icons/large/2032.imgp",
+      "iconUrl": "assets/pak-icons/db/2032.png"
+    },
+    {
+      "itemId": 5205,
+      "name": "Кристалл проницания",
+      "iconId": 2035,
+      "iconPath": "icons/db_icons/large/2035.imgp",
+      "iconUrl": "assets/pak-icons/db/2035.png"
+    },
+    {
+      "itemId": 6213,
+      "name": "Прозрачный кристалл мудрости",
+      "iconId": 1972,
+      "iconPath": "icons/db_icons/large/1972.imgp",
+      "iconUrl": "assets/pak-icons/db/1972.png"
+    },
+    {
+      "itemId": 6214,
+      "name": "Прозрачный кристалл гармонии",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 6215,
+      "name": "Ясный кристалл точности",
+      "iconId": 1960,
+      "iconPath": "icons/db_icons/large/1960.imgp",
+      "iconUrl": "assets/pak-icons/db/1960.png"
+    },
+    {
+      "itemId": 6216,
+      "name": "Ясный кристалл смертоносности",
+      "iconId": 1966,
+      "iconPath": "icons/db_icons/large/1966.imgp",
+      "iconUrl": "assets/pak-icons/db/1966.png"
+    },
+    {
+      "itemId": 6217,
+      "name": "Огранённый кристалл мудрости",
+      "iconId": 1972,
+      "iconPath": "icons/db_icons/large/1972.imgp",
+      "iconUrl": "assets/pak-icons/db/1972.png"
+    },
+    {
+      "itemId": 6218,
+      "name": "Огранённый кристалл гармонии",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 6219,
+      "name": "Огранённый кристалл коварства",
+      "iconId": 1963,
+      "iconPath": "icons/db_icons/large/1963.imgp",
+      "iconUrl": "assets/pak-icons/db/1963.png"
+    },
+    {
+      "itemId": 6220,
+      "name": "Огранённый кристалл ярости",
+      "iconId": 1960,
+      "iconPath": "icons/db_icons/large/1960.imgp",
+      "iconUrl": "assets/pak-icons/db/1960.png"
+    },
+    {
+      "itemId": 6221,
+      "name": "Огранённый кристалл гнева",
+      "iconId": 1957,
+      "iconPath": "icons/db_icons/large/1957.imgp",
+      "iconUrl": "assets/pak-icons/db/1957.png"
+    },
+    {
+      "itemId": 6222,
+      "name": "Огранённый кристалл воодушевления",
+      "iconId": 1966,
+      "iconPath": "icons/db_icons/large/1966.imgp",
+      "iconUrl": "assets/pak-icons/db/1966.png"
+    },
+    {
+      "itemId": 6223,
+      "name": "Огранённый кристалл храбрости",
+      "iconId": 1954,
+      "iconPath": "icons/db_icons/large/1954.imgp",
+      "iconUrl": "assets/pak-icons/db/1954.png"
+    },
+    {
+      "itemId": 6224,
+      "name": "Огранённый кристалл воли",
+      "iconId": 1969,
+      "iconPath": "icons/db_icons/large/1969.imgp",
+      "iconUrl": "assets/pak-icons/db/1969.png"
+    },
+    {
+      "itemId": 6225,
+      "name": "Огранённый кристалл магии",
+      "iconId": 1972,
+      "iconPath": "icons/db_icons/large/1972.imgp",
+      "iconUrl": "assets/pak-icons/db/1972.png"
+    },
+    {
+      "itemId": 6226,
+      "name": "Огранённый кристалл магии",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 6227,
+      "name": "Звёздный кристалл точности",
+      "iconId": 1960,
+      "iconPath": "icons/db_icons/large/1960.imgp",
+      "iconUrl": "assets/pak-icons/db/1960.png"
+    },
+    {
+      "itemId": 6228,
+      "name": "Звёздный кристалл смертоносности",
+      "iconId": 1966,
+      "iconPath": "icons/db_icons/large/1966.imgp",
+      "iconUrl": "assets/pak-icons/db/1966.png"
+    },
+    {
+      "itemId": 6229,
+      "name": "Звёздный кристалл проворства",
+      "iconId": 1963,
+      "iconPath": "icons/db_icons/large/1963.imgp",
+      "iconUrl": "assets/pak-icons/db/1963.png"
+    },
+    {
+      "itemId": 6230,
+      "name": "Звёздный кристалл проницания",
+      "iconId": 1957,
+      "iconPath": "icons/db_icons/large/1957.imgp",
+      "iconUrl": "assets/pak-icons/db/1957.png"
+    },
+    {
+      "itemId": 8426,
+      "name": "Кристалл магической силы",
+      "iconId": 607,
+      "iconPath": "icons/db_icons/large/607.imgp",
+      "iconUrl": "assets/pak-icons/db/607.png"
+    },
+    {
+      "itemId": 8427,
+      "name": "Кристалл магической силы",
+      "iconId": 607,
+      "iconPath": "icons/db_icons/large/607.imgp",
+      "iconUrl": "assets/pak-icons/db/607.png"
+    },
+    {
+      "itemId": 8599,
+      "name": "Кристалл праведности",
+      "iconId": 2044,
+      "iconPath": "icons/db_icons/large/2044.imgp",
+      "iconUrl": "assets/pak-icons/db/2044.png"
+    },
+    {
+      "itemId": 8600,
+      "name": "Кристалл сокрушения",
+      "iconId": 2035,
+      "iconPath": "icons/db_icons/large/2035.imgp",
+      "iconUrl": "assets/pak-icons/db/2035.png"
+    },
+    {
+      "itemId": 8601,
+      "name": "Кристалл истребления",
+      "iconId": 2032,
+      "iconPath": "icons/db_icons/large/2032.imgp",
+      "iconUrl": "assets/pak-icons/db/2032.png"
+    },
+    {
+      "itemId": 8602,
+      "name": "Кристалл ненависти",
+      "iconId": 2026,
+      "iconPath": "icons/db_icons/large/2026.imgp",
+      "iconUrl": "assets/pak-icons/db/2026.png"
+    },
+    {
+      "itemId": 9684,
+      "name": "Огранённый кристалл праведности",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 9685,
+      "name": "Огранённый кристалл сокрушения",
+      "iconId": 1963,
+      "iconPath": "icons/db_icons/large/1963.imgp",
+      "iconUrl": "assets/pak-icons/db/1963.png"
+    },
+    {
+      "itemId": 9686,
+      "name": "Огранённый кристалл истребления",
+      "iconId": 1960,
+      "iconPath": "icons/db_icons/large/1960.imgp",
+      "iconUrl": "assets/pak-icons/db/1960.png"
+    },
+    {
+      "itemId": 9687,
+      "name": "Огранённый кристалл ненависти",
+      "iconId": 1957,
+      "iconPath": "icons/db_icons/large/1957.imgp",
+      "iconUrl": "assets/pak-icons/db/1957.png"
+    },
+    {
+      "itemId": 9688,
+      "name": "Огранённый кристалл магии",
+      "iconId": 1954,
+      "iconPath": "icons/db_icons/large/1954.imgp",
+      "iconUrl": "assets/pak-icons/db/1954.png"
+    },
+    {
+      "itemId": 9689,
+      "name": "Огранённый кристалл магии",
+      "iconId": 1966,
+      "iconPath": "icons/db_icons/large/1966.imgp",
+      "iconUrl": "assets/pak-icons/db/1966.png"
+    },
+    {
+      "itemId": 9690,
+      "name": "Тусклый кристалл праведности",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 9691,
+      "name": "Тусклый кристалл сокрушения",
+      "iconId": 1963,
+      "iconPath": "icons/db_icons/large/1963.imgp",
+      "iconUrl": "assets/pak-icons/db/1963.png"
+    },
+    {
+      "itemId": 9692,
+      "name": "Тусклый кристалл истребления",
+      "iconId": 1960,
+      "iconPath": "icons/db_icons/large/1960.imgp",
+      "iconUrl": "assets/pak-icons/db/1960.png"
+    },
+    {
+      "itemId": 9693,
+      "name": "Тусклый кристалл ненависти",
+      "iconId": 1957,
+      "iconPath": "icons/db_icons/large/1957.imgp",
+      "iconUrl": "assets/pak-icons/db/1957.png"
+    },
+    {
+      "itemId": 9694,
+      "name": "Тусклый кристалл магии",
+      "iconId": 1972,
+      "iconPath": "icons/db_icons/large/1972.imgp",
+      "iconUrl": "assets/pak-icons/db/1972.png"
+    },
+    {
+      "itemId": 9695,
+      "name": "Тусклый кристалл магии",
+      "iconId": 1972,
+      "iconPath": "icons/db_icons/large/1972.imgp",
+      "iconUrl": "assets/pak-icons/db/1972.png"
+    },
+    {
+      "itemId": 10416,
+      "name": "Огранённый кристалл магии",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 10417,
+      "name": "Огранённый кристалл магии",
+      "iconId": 1966,
+      "iconPath": "icons/db_icons/large/1966.imgp",
+      "iconUrl": "assets/pak-icons/db/1966.png"
+    },
+    {
+      "itemId": 10418,
+      "name": "Тусклый кристалл магии",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 10419,
+      "name": "Тусклый кристалл магии",
+      "iconId": 1966,
+      "iconPath": "icons/db_icons/large/1966.imgp",
+      "iconUrl": "assets/pak-icons/db/1966.png"
+    },
+    {
+      "itemId": 10420,
+      "name": "Кристалл добродетели",
+      "iconId": 2044,
+      "iconPath": "icons/db_icons/large/2044.imgp",
+      "iconUrl": "assets/pak-icons/db/2044.png"
+    },
+    {
+      "itemId": 10421,
+      "name": "Кристалл высокомерия",
+      "iconId": 2041,
+      "iconPath": "icons/db_icons/large/2041.imgp",
+      "iconUrl": "assets/pak-icons/db/2041.png"
+    },
+    {
+      "itemId": 10429,
+      "name": "Норлантский кристалл коварства",
+      "iconId": 1987,
+      "iconPath": "icons/db_icons/large/1987.imgp",
+      "iconUrl": "assets/pak-icons/db/1987.png"
+    },
+    {
+      "itemId": 10430,
+      "name": "Норлантский кристалл ярости",
+      "iconId": 1978,
+      "iconPath": "icons/db_icons/large/1978.imgp",
+      "iconUrl": "assets/pak-icons/db/1978.png"
+    },
+    {
+      "itemId": 10431,
+      "name": "Норлантский кристалл гнева",
+      "iconId": 1981,
+      "iconPath": "icons/db_icons/large/1981.imgp",
+      "iconUrl": "assets/pak-icons/db/1981.png"
+    },
+    {
+      "itemId": 10432,
+      "name": "Норлантский кристалл воодушевления",
+      "iconId": 1996,
+      "iconPath": "icons/db_icons/large/1996.imgp",
+      "iconUrl": "assets/pak-icons/db/1996.png"
+    },
+    {
+      "itemId": 10433,
+      "name": "Норлантский кристалл воли",
+      "iconId": 1984,
+      "iconPath": "icons/db_icons/large/1984.imgp",
+      "iconUrl": "assets/pak-icons/db/1984.png"
+    },
+    {
+      "itemId": 10434,
+      "name": "Норлантский кристалл храбрости",
+      "iconId": 1993,
+      "iconPath": "icons/db_icons/large/1993.imgp",
+      "iconUrl": "assets/pak-icons/db/1993.png"
+    },
+    {
+      "itemId": 10435,
+      "name": "Норлантский кристалл праведности",
+      "iconId": 1999,
+      "iconPath": "icons/db_icons/large/1999.imgp",
+      "iconUrl": "assets/pak-icons/db/1999.png"
+    },
+    {
+      "itemId": 10436,
+      "name": "Норлантский кристалл сокрушения",
+      "iconId": 1987,
+      "iconPath": "icons/db_icons/large/1987.imgp",
+      "iconUrl": "assets/pak-icons/db/1987.png"
+    },
+    {
+      "itemId": 10437,
+      "name": "Норлантский кристалл истребления",
+      "iconId": 1978,
+      "iconPath": "icons/db_icons/large/1978.imgp",
+      "iconUrl": "assets/pak-icons/db/1978.png"
+    },
+    {
+      "itemId": 10438,
+      "name": "Норлантский кристалл ненависти",
+      "iconId": 1981,
+      "iconPath": "icons/db_icons/large/1981.imgp",
+      "iconUrl": "assets/pak-icons/db/1981.png"
+    },
+    {
+      "itemId": 10439,
+      "name": "Норлантский кристалл добродетели",
+      "iconId": 1999,
+      "iconPath": "icons/db_icons/large/1999.imgp",
+      "iconUrl": "assets/pak-icons/db/1999.png"
+    },
+    {
+      "itemId": 10440,
+      "name": "Норлантский кристалл высокомерия",
+      "iconId": 1996,
+      "iconPath": "icons/db_icons/large/1996.imgp",
+      "iconUrl": "assets/pak-icons/db/1996.png"
+    },
+    {
+      "itemId": 10441,
+      "name": "Норлантский кристалл магии",
+      "iconId": 1990,
+      "iconPath": "icons/db_icons/large/1990.imgp",
+      "iconUrl": "assets/pak-icons/db/1990.png"
+    },
+    {
+      "itemId": 10442,
+      "name": "Норлантский кристалл магии",
+      "iconId": 1999,
+      "iconPath": "icons/db_icons/large/1999.imgp",
+      "iconUrl": "assets/pak-icons/db/1999.png"
+    },
+    {
+      "itemId": 10443,
+      "name": "Норлантский кристалл магии",
+      "iconId": 1996,
+      "iconPath": "icons/db_icons/large/1996.imgp",
+      "iconUrl": "assets/pak-icons/db/1996.png"
+    },
+    {
+      "itemId": 10444,
+      "name": "Норлантский кристалл магии",
+      "iconId": 1996,
+      "iconPath": "icons/db_icons/large/1996.imgp",
+      "iconUrl": "assets/pak-icons/db/1996.png"
+    },
+    {
+      "itemId": 10445,
+      "name": "Норлантский кристалл мудрости",
+      "iconId": 1990,
+      "iconPath": "icons/db_icons/large/1990.imgp",
+      "iconUrl": "assets/pak-icons/db/1990.png"
+    },
+    {
+      "itemId": 10446,
+      "name": "Норлантский кристалл точности",
+      "iconId": 1978,
+      "iconPath": "icons/db_icons/large/1978.imgp",
+      "iconUrl": "assets/pak-icons/db/1978.png"
+    },
+    {
+      "itemId": 10447,
+      "name": "Норлантский кристалл смертоносности",
+      "iconId": 1996,
+      "iconPath": "icons/db_icons/large/1996.imgp",
+      "iconUrl": "assets/pak-icons/db/1996.png"
+    },
+    {
+      "itemId": 10448,
+      "name": "Норлантский кристалл гармонии",
+      "iconId": 1999,
+      "iconPath": "icons/db_icons/large/1999.imgp",
+      "iconUrl": "assets/pak-icons/db/1999.png"
+    },
+    {
+      "itemId": 11364,
+      "name": "Ледяной кристалл",
+      "iconId": 2047,
+      "iconPath": "icons/db_icons/large/2047.imgp",
+      "iconUrl": "assets/pak-icons/db/2047.png"
+    },
+    {
+      "itemId": 11389,
+      "name": "Ледяной кристалл коварства",
+      "iconId": 2035,
+      "iconPath": "icons/db_icons/large/2035.imgp",
+      "iconUrl": "assets/pak-icons/db/2035.png"
+    },
+    {
+      "itemId": 11390,
+      "name": "Ледяной кристалл ярости",
+      "iconId": 604,
+      "iconPath": "icons/db_icons/large/604.imgp",
+      "iconUrl": "assets/pak-icons/db/604.png"
+    },
+    {
+      "itemId": 11391,
+      "name": "Ледяной кристалл воли",
+      "iconId": 2047,
+      "iconPath": "icons/db_icons/large/2047.imgp",
+      "iconUrl": "assets/pak-icons/db/2047.png"
+    },
+    {
+      "itemId": 11392,
+      "name": "Ледяной кристалл храбрости",
+      "iconId": 2047,
+      "iconPath": "icons/db_icons/large/2047.imgp",
+      "iconUrl": "assets/pak-icons/db/2047.png"
+    },
+    {
+      "itemId": 11393,
+      "name": "Ледяной кристалл гнева",
+      "iconId": 2026,
+      "iconPath": "icons/db_icons/large/2026.imgp",
+      "iconUrl": "assets/pak-icons/db/2026.png"
+    },
+    {
+      "itemId": 11394,
+      "name": "Ледяной кристалл воодушевления",
+      "iconId": 2029,
+      "iconPath": "icons/db_icons/large/2029.imgp",
+      "iconUrl": "assets/pak-icons/db/2029.png"
+    },
+    {
+      "itemId": 11395,
+      "name": "Ледяной кристалл магии",
+      "iconId": 2038,
+      "iconPath": "icons/db_icons/large/2038.imgp",
+      "iconUrl": "assets/pak-icons/db/2038.png"
+    },
+    {
+      "itemId": 11396,
+      "name": "Ледяной кристалл магии",
+      "iconId": 2044,
+      "iconPath": "icons/db_icons/large/2044.imgp",
+      "iconUrl": "assets/pak-icons/db/2044.png"
+    },
+    {
+      "itemId": 11397,
+      "name": "Ледяной кристалл магии",
+      "iconId": 607,
+      "iconPath": "icons/db_icons/large/607.imgp",
+      "iconUrl": "assets/pak-icons/db/607.png"
+    },
+    {
+      "itemId": 11398,
+      "name": "Ледяной кристалл магии",
+      "iconId": 607,
+      "iconPath": "icons/db_icons/large/607.imgp",
+      "iconUrl": "assets/pak-icons/db/607.png"
+    },
+    {
+      "itemId": 11399,
+      "name": "Ледяной кристалл праведности",
+      "iconId": 2044,
+      "iconPath": "icons/db_icons/large/2044.imgp",
+      "iconUrl": "assets/pak-icons/db/2044.png"
+    },
+    {
+      "itemId": 11400,
+      "name": "Ледяной кристалл сокрушения",
+      "iconId": 2035,
+      "iconPath": "icons/db_icons/large/2035.imgp",
+      "iconUrl": "assets/pak-icons/db/2035.png"
+    },
+    {
+      "itemId": 11401,
+      "name": "Ледяной кристалл истребления",
+      "iconId": 2032,
+      "iconPath": "icons/db_icons/large/2032.imgp",
+      "iconUrl": "assets/pak-icons/db/2032.png"
+    },
+    {
+      "itemId": 11402,
+      "name": "Ледяной кристалл ненависти",
+      "iconId": 2026,
+      "iconPath": "icons/db_icons/large/2026.imgp",
+      "iconUrl": "assets/pak-icons/db/2026.png"
+    },
+    {
+      "itemId": 11403,
+      "name": "Ледяной кристалл добродетели",
+      "iconId": 2044,
+      "iconPath": "icons/db_icons/large/2044.imgp",
+      "iconUrl": "assets/pak-icons/db/2044.png"
+    },
+    {
+      "itemId": 11404,
+      "name": "Ледяной кристалл высокомерия",
+      "iconId": 2041,
+      "iconPath": "icons/db_icons/large/2041.imgp",
+      "iconUrl": "assets/pak-icons/db/2041.png"
+    },
+    {
+      "itemId": 16916,
+      "name": "Кристалл ловкости",
+      "iconId": 3825,
+      "iconPath": "icons/db_icons/large/3825.imgp",
+      "iconUrl": "assets/pak-icons/db/3825.png"
+    },
+    {
+      "itemId": 18014,
+      "name": "Кристалл ошеломления",
+      "iconId": 3444,
+      "iconPath": "icons/db_icons/large/3444.imgp",
+      "iconUrl": "assets/pak-icons/db/3444.png"
+    },
+    {
+      "itemId": 18878,
+      "name": "Кристалл свирепости",
+      "iconId": 3577,
+      "iconPath": "icons/db_icons/large/3577.imgp",
+      "iconUrl": "assets/pak-icons/db/3577.png"
+    },
+    {
+      "itemId": 19393,
+      "name": "Механический кристалл коварства",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19394,
+      "name": "Механический кристалл ярости",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19395,
+      "name": "Механический кристалл гнева",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19396,
+      "name": "Механический кристалл воодушевления",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19397,
+      "name": "Механический кристалл воли",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19398,
+      "name": "Механический кристалл храбрости",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19399,
+      "name": "Механический кристалл праведности",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19400,
+      "name": "Механический кристалл сокрушения",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19401,
+      "name": "Механический кристалл истребления",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19402,
+      "name": "Механический кристалл ненависти",
+      "iconId": 599,
+      "iconPath": "icons/db_icons/large/599.imgp",
+      "iconUrl": "assets/pak-icons/db/599.png"
+    },
+    {
+      "itemId": 19403,
+      "name": "Механический кристалл добродетели",
+      "iconId": 600,
+      "iconPath": "icons/db_icons/large/600.imgp",
+      "iconUrl": "assets/pak-icons/db/600.png"
+    },
+    {
+      "itemId": 19404,
+      "name": "Механический кристалл высокомерия",
+      "iconId": 600,
+      "iconPath": "icons/db_icons/large/600.imgp",
+      "iconUrl": "assets/pak-icons/db/600.png"
+    },
+    {
+      "itemId": 19405,
+      "name": "Механический кристалл магии",
+      "iconId": 600,
+      "iconPath": "icons/db_icons/large/600.imgp",
+      "iconUrl": "assets/pak-icons/db/600.png"
+    },
+    {
+      "itemId": 19406,
+      "name": "Механический кристалл точности",
+      "iconId": 602,
+      "iconPath": "icons/db_icons/large/602.imgp",
+      "iconUrl": "assets/pak-icons/db/602.png"
+    },
+    {
+      "itemId": 19407,
+      "name": "Механический кристалл смертоносности",
+      "iconId": 602,
+      "iconPath": "icons/db_icons/large/602.imgp",
+      "iconUrl": "assets/pak-icons/db/602.png"
+    },
+    {
+      "itemId": 19408,
+      "name": "Механический кристалл гармонии",
+      "iconId": 601,
+      "iconPath": "icons/db_icons/large/601.imgp",
+      "iconUrl": "assets/pak-icons/db/601.png"
+    },
+    {
+      "itemId": 19409,
+      "name": "Механический кристалл мудрости",
+      "iconId": 601,
+      "iconPath": "icons/db_icons/large/601.imgp",
+      "iconUrl": "assets/pak-icons/db/601.png"
+    },
+    {
+      "itemId": 19410,
+      "name": "Механический кристалл проворства",
+      "iconId": 602,
+      "iconPath": "icons/db_icons/large/602.imgp",
+      "iconUrl": "assets/pak-icons/db/602.png"
+    },
+    {
+      "itemId": 19411,
+      "name": "Механический кристалл проницания",
+      "iconId": 602,
+      "iconPath": "icons/db_icons/large/602.imgp",
+      "iconUrl": "assets/pak-icons/db/602.png"
+    },
+    {
+      "itemId": 19683,
+      "name": "Кристалл уничтожения",
+      "iconId": 2044,
+      "iconPath": "icons/db_icons/large/2044.imgp",
+      "iconUrl": "assets/pak-icons/db/2044.png"
+    },
+    {
+      "itemId": 19684,
+      "name": "Огранённый кристалл уничтожения",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 19685,
+      "name": "Огранённый кристалл уничтожения",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 19686,
+      "name": "Тусклый кристалл уничтожения",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 19687,
+      "name": "Тусклый кристалл уничтожения",
+      "iconId": 1975,
+      "iconPath": "icons/db_icons/large/1975.imgp",
+      "iconUrl": "assets/pak-icons/db/1975.png"
+    },
+    {
+      "itemId": 19688,
+      "name": "Норлантский кристалл уничтожения",
+      "iconId": 1999,
+      "iconPath": "icons/db_icons/large/1999.imgp",
+      "iconUrl": "assets/pak-icons/db/1999.png"
+    },
+    {
+      "itemId": 19689,
+      "name": "Механический кристалл уничтожения",
+      "iconId": 600,
+      "iconPath": "icons/db_icons/large/600.imgp",
+      "iconUrl": "assets/pak-icons/db/600.png"
+    },
+    {
+      "itemId": 20588,
+      "name": "Кристалл неистовости",
+      "iconId": 3824,
+      "iconPath": "icons/db_icons/large/3824.imgp",
+      "iconUrl": "assets/pak-icons/db/3824.png"
+    },
+    {
+      "itemId": 26415,
+      "name": "Кристалл кровожадности",
+      "iconId": 5018,
+      "iconPath": "icons/db_icons/large/5018.imgp",
+      "iconUrl": "assets/pak-icons/db/5018.png"
+    },
+    {
+      "itemId": 27489,
+      "name": "Кристалл пронзания",
+      "iconId": 5133,
+      "iconPath": "icons/db_icons/large/5133.imgp",
+      "iconUrl": "assets/pak-icons/db/5133.png"
+    },
+    {
+      "itemId": 37368,
+      "name": "Кристалл убойности",
+      "iconId": 6781,
+      "iconPath": "icons/db_icons/large/6781.imgp",
+      "iconUrl": "assets/pak-icons/db/6781.png"
+    },
+    {
+      "itemId": 39068,
+      "name": "Кристалл знойности",
+      "iconId": 7211,
+      "iconPath": "icons/db_icons/large/7211.imgp",
+      "iconUrl": "assets/pak-icons/db/7211.png"
+    }
+  ],
+  "runes": [
+    {
+      "itemId": 2658,
+      "name": "руна 1",
+      "iconId": 572,
+      "iconPath": "icons/db_icons/large/572.imgp",
+      "iconUrl": "assets/pak-icons/db/572.png"
+    },
+    {
+      "itemId": 2659,
+      "name": "руна 2",
+      "iconId": 571,
+      "iconPath": "icons/db_icons/large/571.imgp",
+      "iconUrl": "assets/pak-icons/db/571.png"
+    },
+    {
+      "itemId": 4283,
+      "name": "Искаженная руна выносливости",
+      "iconId": 571,
+      "iconPath": "icons/db_icons/large/571.imgp",
+      "iconUrl": "assets/pak-icons/db/571.png"
+    },
+    {
+      "itemId": 4284,
+      "name": "Искаженная руна уклонения",
+      "iconId": 570,
+      "iconPath": "icons/db_icons/large/570.imgp",
+      "iconUrl": "assets/pak-icons/db/570.png"
+    },
+    {
+      "itemId": 4285,
+      "name": "Искаженная руна исцеления",
+      "iconId": 571,
+      "iconPath": "icons/db_icons/large/571.imgp",
+      "iconUrl": "assets/pak-icons/db/571.png"
+    },
+    {
+      "itemId": 4286,
+      "name": "Искаженная руна отражения",
+      "iconId": 572,
+      "iconPath": "icons/db_icons/large/572.imgp",
+      "iconUrl": "assets/pak-icons/db/572.png"
+    },
+    {
+      "itemId": 4287,
+      "name": "Младшая руна выносливости",
+      "iconId": 571,
+      "iconPath": "icons/db_icons/large/571.imgp",
+      "iconUrl": "assets/pak-icons/db/571.png"
+    },
+    {
+      "itemId": 4288,
+      "name": "Младшая руна исцеления",
+      "iconId": 571,
+      "iconPath": "icons/db_icons/large/571.imgp",
+      "iconUrl": "assets/pak-icons/db/571.png"
+    },
+    {
+      "itemId": 4289,
+      "name": "Искаженная руна защиты",
+      "iconId": 572,
+      "iconPath": "icons/db_icons/large/572.imgp",
+      "iconUrl": "assets/pak-icons/db/572.png"
+    },
+    {
+      "itemId": 4290,
+      "name": "Младшая руна отражения",
+      "iconId": 572,
+      "iconPath": "icons/db_icons/large/572.imgp",
+      "iconUrl": "assets/pak-icons/db/572.png"
+    },
+    {
+      "itemId": 4291,
+      "name": "Младшая руна уклонения",
+      "iconId": 570,
+      "iconPath": "icons/db_icons/large/570.imgp",
+      "iconUrl": "assets/pak-icons/db/570.png"
+    },
+    {
+      "itemId": 4292,
+      "name": "Младшая руна защиты",
+      "iconId": 572,
+      "iconPath": "icons/db_icons/large/572.imgp",
+      "iconUrl": "assets/pak-icons/db/572.png"
+    },
+    {
+      "itemId": 4293,
+      "name": "Младшая руна устойчивости",
+      "iconId": 575,
+      "iconPath": "icons/db_icons/large/575.imgp",
+      "iconUrl": "assets/pak-icons/db/575.png"
+    },
+    {
+      "itemId": 4507,
+      "name": "Незавершенная руна выносливости",
+      "iconId": 1885,
+      "iconPath": "icons/db_icons/large/1885.imgp",
+      "iconUrl": "assets/pak-icons/db/1885.png"
+    },
+    {
+      "itemId": 4508,
+      "name": "Незавершенная руна исцеления",
+      "iconId": 1891,
+      "iconPath": "icons/db_icons/large/1891.imgp",
+      "iconUrl": "assets/pak-icons/db/1891.png"
+    },
+    {
+      "itemId": 4509,
+      "name": "Незавершенная руна защиты",
+      "iconId": 1900,
+      "iconPath": "icons/db_icons/large/1900.imgp",
+      "iconUrl": "assets/pak-icons/db/1900.png"
+    },
+    {
+      "itemId": 4510,
+      "name": "Незавершенная руна магии",
+      "iconId": 1882,
+      "iconPath": "icons/db_icons/large/1882.imgp",
+      "iconUrl": "assets/pak-icons/db/1882.png"
+    },
+    {
+      "itemId": 4511,
+      "name": "Незавершенная руна магии",
+      "iconId": 1882,
+      "iconPath": "icons/db_icons/large/1882.imgp",
+      "iconUrl": "assets/pak-icons/db/1882.png"
+    },
+    {
+      "itemId": 4512,
+      "name": "Незавершенная руна магии",
+      "iconId": 1882,
+      "iconPath": "icons/db_icons/large/1882.imgp",
+      "iconUrl": "assets/pak-icons/db/1882.png"
+    },
+    {
+      "itemId": 4513,
+      "name": "Незавершенная руна уклонения",
+      "iconId": 1888,
+      "iconPath": "icons/db_icons/large/1888.imgp",
+      "iconUrl": "assets/pak-icons/db/1888.png"
+    },
+    {
+      "itemId": 4514,
+      "name": "Незавершенная руна отражения",
+      "iconId": 1896,
+      "iconPath": "icons/db_icons/large/1896.imgp",
+      "iconUrl": "assets/pak-icons/db/1896.png"
+    },
+    {
+      "itemId": 4515,
+      "name": "Незавершенная руна преграды",
+      "iconId": 1900,
+      "iconPath": "icons/db_icons/large/1900.imgp",
+      "iconUrl": "assets/pak-icons/db/1900.png"
+    },
+    {
+      "itemId": 4541,
+      "name": "Младшая руна преграды",
+      "iconId": 570,
+      "iconPath": "icons/db_icons/large/570.imgp",
+      "iconUrl": "assets/pak-icons/db/570.png"
+    },
+    {
+      "itemId": 4542,
+      "name": "Искаженная руна преграды",
+      "iconId": 570,
+      "iconPath": "icons/db_icons/large/570.imgp",
+      "iconUrl": "assets/pak-icons/db/570.png"
+    },
+    {
+      "itemId": 4889,
+      "name": "Таинственная руна выносливости",
+      "iconId": 1885,
+      "iconPath": "icons/db_icons/large/1885.imgp",
+      "iconUrl": "assets/pak-icons/db/1885.png"
+    },
+    {
+      "itemId": 4890,
+      "name": "Таинственная руна уклонения",
+      "iconId": 1888,
+      "iconPath": "icons/db_icons/large/1888.imgp",
+      "iconUrl": "assets/pak-icons/db/1888.png"
+    },
+    {
+      "itemId": 4891,
+      "name": "Таинственная руна исцеления",
+      "iconId": 1900,
+      "iconPath": "icons/db_icons/large/1900.imgp",
+      "iconUrl": "assets/pak-icons/db/1900.png"
+    },
+    {
+      "itemId": 4892,
+      "name": "Таинственная руна отражения",
+      "iconId": 1896,
+      "iconPath": "icons/db_icons/large/1896.imgp",
+      "iconUrl": "assets/pak-icons/db/1896.png"
+    },
+    {
+      "itemId": 4893,
+      "name": "Таинственная руна защиты",
+      "iconId": 1891,
+      "iconPath": "icons/db_icons/large/1891.imgp",
+      "iconUrl": "assets/pak-icons/db/1891.png"
+    },
+    {
+      "itemId": 4894,
+      "name": "Таинственная руна преграды",
+      "iconId": 1900,
+      "iconPath": "icons/db_icons/large/1900.imgp",
+      "iconUrl": "assets/pak-icons/db/1900.png"
+    },
+    {
+      "itemId": 4895,
+      "name": "Руна преграды",
+      "iconId": 2250,
+      "iconPath": "icons/db_icons/large/2250.imgp",
+      "iconUrl": "assets/pak-icons/db/2250.png"
+    },
+    {
+      "itemId": 4896,
+      "name": "Таинственная руна магии",
+      "iconId": 1885,
+      "iconPath": "icons/db_icons/large/1885.imgp",
+      "iconUrl": "assets/pak-icons/db/1885.png"
+    },
+    {
+      "itemId": 4897,
+      "name": "Таинственная руна магии",
+      "iconId": 1882,
+      "iconPath": "icons/db_icons/large/1882.imgp",
+      "iconUrl": "assets/pak-icons/db/1882.png"
+    },
+    {
+      "itemId": 4898,
+      "name": "Руна магической защиты",
+      "iconId": 2254,
+      "iconPath": "icons/db_icons/large/2254.imgp",
+      "iconUrl": "assets/pak-icons/db/2254.png"
+    },
+    {
+      "itemId": 4899,
+      "name": "Руна выносливости",
+      "iconId": 2264,
+      "iconPath": "icons/db_icons/large/2264.imgp",
+      "iconUrl": "assets/pak-icons/db/2264.png"
+    },
+    {
+      "itemId": 4900,
+      "name": "Руна уклонения",
+      "iconId": 2258,
+      "iconPath": "icons/db_icons/large/2258.imgp",
+      "iconUrl": "assets/pak-icons/db/2258.png"
+    },
+    {
+      "itemId": 4901,
+      "name": "Руна исцеления",
+      "iconId": 2250,
+      "iconPath": "icons/db_icons/large/2250.imgp",
+      "iconUrl": "assets/pak-icons/db/2250.png"
+    },
+    {
+      "itemId": 4902,
+      "name": "Руна отражения",
+      "iconId": 2262,
+      "iconPath": "icons/db_icons/large/2262.imgp",
+      "iconUrl": "assets/pak-icons/db/2262.png"
+    },
+    {
+      "itemId": 4905,
+      "name": "Руна защиты",
+      "iconId": 2260,
+      "iconPath": "icons/db_icons/large/2260.imgp",
+      "iconUrl": "assets/pak-icons/db/2260.png"
+    },
+    {
+      "itemId": 4909,
+      "name": "Руна магической защиты",
+      "iconId": 2256,
+      "iconPath": "icons/db_icons/large/2256.imgp",
+      "iconUrl": "assets/pak-icons/db/2256.png"
+    },
+    {
+      "itemId": 4910,
+      "name": "Руна магической защиты",
+      "iconId": 2252,
+      "iconPath": "icons/db_icons/large/2252.imgp",
+      "iconUrl": "assets/pak-icons/db/2252.png"
+    },
+    {
+      "itemId": 4911,
+      "name": "Таинственная руна магии",
+      "iconId": 1903,
+      "iconPath": "icons/db_icons/large/1903.imgp",
+      "iconUrl": "assets/pak-icons/db/1903.png"
+    },
+    {
+      "itemId": 5213,
+      "name": "Таинственная руна стойкости",
+      "iconId": 1894,
+      "iconPath": "icons/db_icons/large/1894.imgp",
+      "iconUrl": "assets/pak-icons/db/1894.png"
+    },
+    {
+      "itemId": 5215,
+      "name": "Руна стойкости",
+      "iconId": 2256,
+      "iconPath": "icons/db_icons/large/2256.imgp",
+      "iconUrl": "assets/pak-icons/db/2256.png"
+    },
+    {
+      "itemId": 6231,
+      "name": "Старая руна выносливости",
+      "iconId": 1885,
+      "iconPath": "icons/db_icons/large/1885.imgp",
+      "iconUrl": "assets/pak-icons/db/1885.png"
+    },
+    {
+      "itemId": 6232,
+      "name": "Старшая руна защиты",
+      "iconId": 1900,
+      "iconPath": "icons/db_icons/large/1900.imgp",
+      "iconUrl": "assets/pak-icons/db/1900.png"
+    },
+    {
+      "itemId": 6233,
+      "name": "Старшая руна отражения",
+      "iconId": 1896,
+      "iconPath": "icons/db_icons/large/1896.imgp",
+      "iconUrl": "assets/pak-icons/db/1896.png"
+    },
+    {
+      "itemId": 6234,
+      "name": "Старшая руна преграды",
+      "iconId": 1891,
+      "iconPath": "icons/db_icons/large/1891.imgp",
+      "iconUrl": "assets/pak-icons/db/1891.png"
+    },
+    {
+      "itemId": 6235,
+      "name": "Живая руна выносливости",
+      "iconId": 1885,
+      "iconPath": "icons/db_icons/large/1885.imgp",
+      "iconUrl": "assets/pak-icons/db/1885.png"
+    },
+    {
+      "itemId": 6236,
+      "name": "Живая руна уклонения",
+      "iconId": 1888,
+      "iconPath": "icons/db_icons/large/1888.imgp",
+      "iconUrl": "assets/pak-icons/db/1888.png"
+    },
+    {
+      "itemId": 6237,
+      "name": "Высшая руна защиты",
+      "iconId": 1900,
+      "iconPath": "icons/db_icons/large/1900.imgp",
+      "iconUrl": "assets/pak-icons/db/1900.png"
+    },
+    {
+      "itemId": 6238,
+      "name": "Высшая руна исцеления",
+      "iconId": 1891,
+      "iconPath": "icons/db_icons/large/1891.imgp",
+      "iconUrl": "assets/pak-icons/db/1891.png"
+    },
+    {
+      "itemId": 10449,
+      "name": "Норлантская руна выносливости",
+      "iconId": 1885,
+      "iconPath": "icons/db_icons/large/1885.imgp",
+      "iconUrl": "assets/pak-icons/db/1885.png"
+    },
+    {
+      "itemId": 10450,
+      "name": "Норлантская руна исцеления",
+      "iconId": 1891,
+      "iconPath": "icons/db_icons/large/1891.imgp",
+      "iconUrl": "assets/pak-icons/db/1891.png"
+    },
+    {
+      "itemId": 10451,
+      "name": "Норлантская руна уклонения",
+      "iconId": 1888,
+      "iconPath": "icons/db_icons/large/1888.imgp",
+      "iconUrl": "assets/pak-icons/db/1888.png"
+    },
+    {
+      "itemId": 10452,
+      "name": "Норлантская руна отражения",
+      "iconId": 1896,
+      "iconPath": "icons/db_icons/large/1896.imgp",
+      "iconUrl": "assets/pak-icons/db/1896.png"
+    },
+    {
+      "itemId": 10453,
+      "name": "Норлантская руна преграды",
+      "iconId": 1891,
+      "iconPath": "icons/db_icons/large/1891.imgp",
+      "iconUrl": "assets/pak-icons/db/1891.png"
+    },
+    {
+      "itemId": 16917,
+      "name": "Руна вампиризма",
+      "iconId": 4248,
+      "iconPath": "icons/db_icons/large/4248.imgp",
+      "iconUrl": "assets/pak-icons/db/4248.png"
+    },
+    {
+      "itemId": 18357,
+      "name": "Руна возмездия",
+      "iconId": 4249,
+      "iconPath": "icons/db_icons/large/4249.imgp",
+      "iconUrl": "assets/pak-icons/db/4249.png"
+    },
+    {
+      "itemId": 18877,
+      "name": "Руна надежности",
+      "iconId": 3576,
+      "iconPath": "icons/db_icons/large/3576.imgp",
+      "iconUrl": "assets/pak-icons/db/3576.png"
+    },
+    {
+      "itemId": 19412,
+      "name": "Механическая руна выносливости",
+      "iconId": 571,
+      "iconPath": "icons/db_icons/large/571.imgp",
+      "iconUrl": "assets/pak-icons/db/571.png"
+    },
+    {
+      "itemId": 19413,
+      "name": "Механическая руна исцеления",
+      "iconId": 571,
+      "iconPath": "icons/db_icons/large/571.imgp",
+      "iconUrl": "assets/pak-icons/db/571.png"
+    },
+    {
+      "itemId": 19414,
+      "name": "Механическая руна уклонения",
+      "iconId": 570,
+      "iconPath": "icons/db_icons/large/570.imgp",
+      "iconUrl": "assets/pak-icons/db/570.png"
+    },
+    {
+      "itemId": 19415,
+      "name": "Механическая руна отражения",
+      "iconId": 570,
+      "iconPath": "icons/db_icons/large/570.imgp",
+      "iconUrl": "assets/pak-icons/db/570.png"
+    },
+    {
+      "itemId": 19416,
+      "name": "Механическая руна преграды",
+      "iconId": 570,
+      "iconPath": "icons/db_icons/large/570.imgp",
+      "iconUrl": "assets/pak-icons/db/570.png"
+    },
+    {
+      "itemId": 19417,
+      "name": "Механическая руна защиты",
+      "iconId": 575,
+      "iconPath": "icons/db_icons/large/575.imgp",
+      "iconUrl": "assets/pak-icons/db/575.png"
+    },
+    {
+      "itemId": 19418,
+      "name": "Механическая руна магии",
+      "iconId": 575,
+      "iconPath": "icons/db_icons/large/575.imgp",
+      "iconUrl": "assets/pak-icons/db/575.png"
+    },
+    {
+      "itemId": 19419,
+      "name": "Механическая руна надёжности",
+      "iconId": 574,
+      "iconPath": "icons/db_icons/large/574.imgp",
+      "iconUrl": "assets/pak-icons/db/574.png"
+    },
+    {
+      "itemId": 22103,
+      "name": "Руна сопротивления",
+      "iconId": 4247,
+      "iconPath": "icons/db_icons/large/4247.imgp",
+      "iconUrl": "assets/pak-icons/db/4247.png"
+    }
+  ]
+}
