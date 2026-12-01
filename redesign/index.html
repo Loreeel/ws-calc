@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WS Calc — новый интерфейс</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="WS Calc, новый интерфейс"><span class="brand-mark">W<span>✦</span></span><span><strong>WS CALC</strong><small>Мастерская сборок</small></span></a>
+      <span class="header-label">Редизайн · игровая база 24.09.2026</span>
+      <a class="old-site" href="../">Текущая версия ↗</a>
+    </header>
+
+    <main class="workspace">
+      <div class="workspace-intro"><p class="eyebrow">Конструктор персонажа</p><h1>Соберите своего героя</h1><p>Выберите класс, изучите ветви талантов и настройте усиления гильдии.</p></div>
+      <div class="workspace-grid">
+        <aside class="character-panel panel">
+          <button class="character-picker" id="openClassPicker" type="button" aria-label="Выбрать фракцию и класс">
+            <span class="class-portrait"><img id="selectedClassIcon" alt=""></span>
+            <span class="character-picker-copy"><strong id="selectedClassName">Паладин</strong><small id="selectedFactionName">Избранные</small></span>
+            <span class="picker-arrow">⇄</span>
+          </button>
+          <div class="panel-heading"><div><p class="eyebrow">Снаряжение</p><h2>Экипировка</h2></div><span class="status-pill">Черновик</span></div>
+          <p class="equipment-intro">Ячейки персонажа. Подбор предметов, кристаллы и усиление будут подключены после расшифровки их значений.</p>
+          <div class="equipment-grid" aria-label="Пустые ячейки экипировки" id="equipmentGrid"></div>
+          <div class="equipment-note"><span>◇</span><p>Слоты пока не участвуют в расчёте.</p></div>
+        </aside>
+
+        <section class="main-panel panel">
+          <nav class="main-tabs" aria-label="Разделы персонажа">
+            <button class="main-tab is-active" data-tab="talents" type="button">✦ <span>Таланты</span></button>
+            <button class="main-tab" data-tab="guild" type="button">◇ <span>Гильдия и замок</span></button>
+          </nav>
+          <section id="talentsView" class="view is-active" aria-label="Дерево талантов">
+            <div class="view-header"><div><p class="eyebrow">Пути развития</p><h2 id="treeHeading">Таланты</h2><p id="treeSubtitle" class="muted"></p></div><span class="selection-counter" id="selectionCounter">0 выбрано</span></div>
+            <div class="tree-chooser" id="treeChooser" role="tablist" aria-label="Выбор дерева"></div>
+            <div class="tree-layout">
+              <div class="tree-viewport" id="treeViewport" tabindex="0"><div class="tree-canvas" id="treeCanvas"><svg class="tree-links" id="treeLinks" aria-hidden="true"></svg><div id="treeNodes" class="tree-nodes"></div></div></div>
+              <aside class="talent-details" id="talentDetails"><div class="details-empty"><span>✧</span><h3>Выберите талант</h3><p>Нажмите на узел дерева, чтобы увидеть его описание и связи.</p></div></aside>
+            </div>
+          </section>
+          <section id="guildView" class="view" aria-label="Навыки гильдии и бафы замка">
+            <div class="view-header"><div><p class="eyebrow">Поддержка героя</p><h2>Гильдия и замок</h2><p class="muted">Настройки сохраняются локально. Числовые эффекты пока не включены в расчёт.</p></div></div>
+            <div class="guild-layout"><section class="settings-card"><div class="settings-title"><span>Ⅰ</span><div><h3>Навыки гильдии</h3><p>Выберите изученный уровень пассивных навыков</p></div></div><div id="guildSkills"></div></section>
+              <section class="settings-card"><div class="settings-title"><span>Ⅱ</span><div><h3>Баффы замка</h3><p>Инстинкты и эффекты замковых локаций</p></div></div><div class="castle-pills" id="castleLocations"></div><div id="castleBuffs"></div></section></div>
+          </section>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="class-dialog" id="classDialog" aria-labelledby="classDialogTitle"><div class="dialog-top"><div><p class="eyebrow">Создание героя</p><h2 id="classDialogTitle">Выберите фракцию и класс</h2></div><button id="closeClassPicker" class="dialog-close" type="button" aria-label="Закрыть">×</button></div><div class="dialog-body"><h3>Фракция</h3><div class="faction-options" id="factionOptions"></div><h3>Класс</h3><div class="class-options" id="classOptions"></div></div></dialog>
+  <script src="./app.js" defer></script>
+</body>
+</html>
